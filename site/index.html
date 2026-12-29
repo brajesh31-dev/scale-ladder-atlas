@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scale Ladder Atlas — an exact SI metre register</title>
+<meta name="description" content="Explore 24 SI prefixes and exact decimal conversions on an exponent ruler.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/scale-ladder-atlas/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to conversion bench</a>
+<header><span>THE SCALE LADDER / ATLAS</span><span>METRIC STUDIES · PLATE 01</span></header>
+<main><section class="intro"><div><p class="label">A DECIMAL REGISTER FOR LENGTH</p>
+<h1>Move the point.<br>Keep the measure.</h1>
+<p>One metre, twenty-four named prefixes and an exact decimal ladder. Compare selected units on a logarithmic exponent scale and convert a hypothetical length, without floating-point rounding.</p></div>
+<img src="./art/register.svg" alt="Original geometric ruler and optical measure illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">EXPONENT RULER / POWERS OF TEN</p>
+<p>Each equal tick changes the exponent by three; smaller intervening prefix positions remain exact.</p>
+<svg viewBox="0 0 660 140" role="img" aria-label="Draft source and target positions on a logarithmic ruler"><g id="ticks"></g>
+<line id="from-mark" y1="18" y2="86" class="source"></line><circle id="from-dot" cy="18" r="6" class="source"></circle>
+<line id="to-mark" y1="86" y2="122" class="target"></line><circle id="to-dot" cy="122" r="6" class="target"></circle></svg>
+<p id="marker-legend"></p>
+<div class="receipt"><p class="label">APPLIED EXACT RESULT</p><output id="result"></output><p id="shift"></p></div>
+<div class="receipt draft"><p class="label">DRAFT EXACT RESULT</p><output id="draft-result"></output><p id="draft-shift"></p></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable SI reference table"><table><caption>Prefix reference, case-sensitive metre symbols</caption><thead><tr><th scope="col">Name</th><th scope="col">Symbol</th><th scope="col">Power</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<aside><p class="label">CONVERSION CONTROL / DRAFT</p>
+<label for="amount">Decimal amount</label><input id="amount" inputmode="decimal" type="text" maxlength="13" autocomplete="off" value="1.25" aria-describedby="amount-help">
+<p id="amount-help">0 to 999999.999999; six integer and six fractional digits maximum. No scientific notation.</p>
+<label for="from">From unit</label><select id="from"></select><label for="to">To unit</label><select id="to"></select>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status">Ready</p><p>History: <span id="history">0</span></p>
+<h2>Study examples</h2><div class="presets" id="presets"></div>
+<h2>What the ruler means</h2><p>The ruler positions unit exponents, not physical lengths. The ratio depends on the difference between the two unit exponents. The applied receipt stays unchanged until Apply.</p>
+</aside></div>
+<section class="notes"><h2>Reference and limits</h2><p>Source: <a href="https://www.nist.gov/pml/owm/metric-si-prefixes">NIST Metric SI Prefixes</a>. Metre is the SI length base unit. The micro symbol is Greek μ; prefixes are case sensitive. The ladder is an arithmetic activity with hypothetical values, not a measurement or navigation tool.</p></section>
+</main><footer>Independent mathematical education · original visual atlas · no measurement advice</footer><script type="module" src="./app.mjs"></script></body></html>
