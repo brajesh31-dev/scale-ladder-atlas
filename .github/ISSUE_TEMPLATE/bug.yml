@@ -1,0 +1,16 @@
+name: Conversion or layout discrepancy
+description: Report reproducible exact conversion behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: Decimal amount, source and target units, draft and applied states
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual values, browser and viewport
+    validations:
+      required: true
