@@ -1,0 +1,5 @@
+# Testing
+
+Run npm test for the independent BigInt rational long-division oracle over all 625 ordered prefix pairs × eight sample mantissas (5000 conversion cases), exact table exponents and symbols, coordinates, invalid syntax, zero, history size and no duplicate apply. The oracle uses rational numerator and denominator and repeatedly performs remainder division; the production routine instead positions an exact decimal point.
+
+The hosted Pages workflow uses pinned browser tooling and the shipped static site; four widths (1280, 768, 390, 320) × two motion settings, numeric results, actual SVG marker coordinates, draft/Apply/Undo/Reset behavior, zero through keyboard, invalid syntax, extremes, touch for narrow width, local table scroll and strict document overflow checks, actual 404, no page exceptions. These are planned hosted gate assertions until actual checks complete. The CodeQL workflow opts into minified-file extraction for comprehensive coverage even if source formatting changes; current source remains readable. A successful scan is evidence, not a proof of absence of vulnerabilities.
